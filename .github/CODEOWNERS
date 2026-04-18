@@ -1,0 +1,9 @@
+*                               @muazu
+src/shared/                     @muazu
+src/navigation/                 @muazu
+src/features/articles/          @muazu
+src/features/bookmarks/         @muazu
+__tests__/                      @muazu
+.github/                        @muazu
+package.json                    @muazu
+tsconfig.json                   @muazu
